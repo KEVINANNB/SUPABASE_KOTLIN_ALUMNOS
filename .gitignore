@@ -8,3 +8,5 @@
 *.jks
 *.keystore
 *.supabase.properties
+*.gitignore
+*.supabase.properties
