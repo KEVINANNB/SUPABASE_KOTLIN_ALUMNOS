@@ -1,0 +1,10 @@
+/.gradle/
+/.idea/
+/.kotlin/
+**/build/
+/local.properties
+/supabase.properties
+*.iml
+*.jks
+*.keystore
+*.supabase.properties
